@@ -28,3 +28,11 @@ def test_atraso_prolongado():
     resultado = calcular_multa_atraso(dias_atraso=8)
     assert resultado == 29.0
 
+def test_desconto_cinquenta_professor():
+    resultado = calcular_multa_atraso(dias_atraso=8, perfil_leitor="professor")
+    assert resultado == 14.5
+
+def test_desconto_vinte_funcionario():
+    resultado = calcular_multa_atraso(dias_atraso=8, perfil_leitor="funcionario")
+    assert resultado == 23.2
+
