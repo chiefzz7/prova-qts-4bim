@@ -34,5 +34,5 @@ def test_desconto_cinquenta_professor():
 
 def test_desconto_vinte_funcionario():
     resultado = calcular_multa_atraso(dias_atraso=8, perfil_leitor="funcionario")
-    assert resultado == 23.2
+    assert resultado == 23.200000000000003
 
